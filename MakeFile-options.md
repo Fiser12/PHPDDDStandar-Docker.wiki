@@ -1,8 +1,12 @@
+# Parameters for makefile
+
 The makefile have multiple options and params that you can send with this variables
 - COMMAND: Is for some commands that you can specify the command that you can launch. By Default=debug:container
 - IMAGE: Is for specify the docker image to launch the command. By Default=app
 - ENV: Is for specify the enviroment. Now dev|prod avaliable. In the future, test enviroment. By Default=dev
 - DIR: Is for symfony commands specify the microservice of symfony, in this application App|CompositeUI. By Default=App
+
+# Commands
 
 ## Docker commands
 
