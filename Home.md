@@ -18,17 +18,25 @@ These instructions will get you a copy of the project up and running on your loc
  
 This project is fully Dockerized and orchestrated with Docker Compose. 
  
-Build the images: 
- 
-``` 
-docker-compose build 
-``` 
- 
-Run the services: 
-``` 
-docker-compose up -d 
-``` 
- 
+##How to install
+
+#### Mac OS
+
+* [Download Docker Stable](https://download.docker.com/mac/stable/Docker.dmg)
+
+#### Ubuntu
+
+ Download and install Docker
+> wget -qO- https://get.docker.com/ | sh
+
+Prepare permissions for Docker
+> sudo usermod -aG docker $(whoami)
+
+Install Docker Compose
+> sudo apt-get update
+> sudo apt-get -y install python-pip
+> sudo pip install docker-compose
+
 Prepare the environment: 
  
 For deploy in dev mode the project have a makefile with the needed commands. 
