@@ -37,9 +37,12 @@ Install Docker Compose
 > sudo apt-get -y install python-pip
 > sudo pip install docker-compose
 
-Prepare the environment: 
+## Prepare the environment: 
  
-For deploy in dev mode the project have a makefile with the needed commands. 
+For deploy in dev or prod mode the project have a makefile with the needed commands.
+
+> make deploy
+> make deploy ENV=prod
 
 ## The objetives of this base project are this:
 
