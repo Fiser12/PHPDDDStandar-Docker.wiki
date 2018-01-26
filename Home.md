@@ -41,7 +41,7 @@ Install Docker Compose
  
 For deploy in dev or prod mode the project have a makefile with the needed commands.
 
-> make deploy
+> make deploy ENV=dev
 
 > make deploy ENV=prod
 
