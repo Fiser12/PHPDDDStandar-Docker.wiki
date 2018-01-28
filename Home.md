@@ -1,5 +1,3 @@
-# PHPDDDStandar use the base of [Lin3s](https://github.com/LIN3S/PhpDDDStandard)
-
 ## Description
 
 In this repository I create a Base of the PHPDDDStandar using docker for simplify the development with a Mysql database, nginx, docker and php-ftm.
