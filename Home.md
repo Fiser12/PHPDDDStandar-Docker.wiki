@@ -35,7 +35,9 @@ Install Docker Compose
 
 > sudo apt-get -y install python-pip
 
-> sudo pip install docker-compose
+> pip install 'docker==2.6.1'
+
+This version is necesary because in the 2.7 fails if you have symbolic links broken, this are generated in the docker image and in the volume you see a symbolic link broke.
 
 > sudo groupadd docker
 
@@ -57,9 +59,9 @@ For deploy in dev or prod mode the project have a makefile with the needed comma
 - [x] Automatize database preparation with migrations when you deploy
 - [X] Production enviroment build
 - [ ] Production enviroment deploy
-- [ ] Test enviroment with PHPSpec and Docker
+- [ ] Test enviroment with PHPSpec and Docker
 - [ ] Test enviroment with Behat and selenium tests
-- [ ] Paralelize the tests with docker in multiple instances
+- [ ] Paralelize the tests with docker in multiple instances
 - [ ] Microservices separation using Docker, Nginx and Symfony applications
 
 You have more information of this objetives in Projects section of Github Page
